@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(45deg, #579e05, #537a0a);
+  background-size: 200% 200%;
+  animation: bgAnimation 3s ease-in-out infinite alternate;
+}
+
+@keyframes bgAnimation {
+  0% {
+    background-position: left;
+  }
+  100% {
+    background-position: right;
+  }
+}
+@keyframes bgMove{
+  0%{background-position:left;}
+  100%{background-position:right;}
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  top:0;
+  background:rgba(0,0,0,0.3);
+  backdrop-filter:blur(10px);
+  padding:15px 0;
+  z-index:1000;
+}
+
+
+nav .nav-container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  max-width:1200px;
+  margin:auto;
+  padding:0 20px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffd700;
+}
+
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:50px;
+}
+
+.hero p{
+  margin:20px 0;
+  font-size:18px;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 30px;
+  background:#ffd700;
+  color:black;
+  border-radius:30px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.bt:hover{
+  background:white;
+}
+
+.section-title{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:40px;
+}
+
+.about{
+  text-align:center;
+  max-width:800px;
+  margin:auto;
+}
+
+
+.skills{
+  max-width:600px;
+  margin:auto;
+}
+
+.skill{
+  margin-bottom:20px;
+}
+
+.skill-name{
+  margin-bottom:5px;
+}
+
+.progress{
+  background:rgba(255,255,255,0.2);
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-bar{
+  height:10px;
+  background:#ffd700;
+}
+
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.contact form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+  margin-bottom:15px;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background: #92ff7f;
+}
+
+.contact button{
+  padding:12px;
+  border:none;
+  background:#ffd700;
+  cursor:pointer;
+  border-radius:20px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+  background:rgba(0,0,0,0.3);
+}
